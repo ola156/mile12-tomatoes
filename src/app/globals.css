@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@theme {
+  --color-tomato-50: #fff1f0;
+  --color-tomato-100: #ffe0dd;
+  --color-tomato-500: #e63b2e;
+  --color-tomato-600: #d62828;
+  --color-tomato-700: #b51f1f;
+  --color-leaf-50: #effaf0;
+  --color-leaf-100: #d6f0da;
+  --color-leaf-600: #2e8b3d;
+  --color-leaf-700: #23702f;
+  --color-leaf-800: #1b5e2c;
+  --color-leaf-900: #123d20;
+  --color-ink: #14231a;
+}
+
+@theme inline {
+  --font-display: var(--font-bricolage), ui-sans-serif, system-ui, sans-serif;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+body {
+  background: #ffffff;
+  color: #1f2937;
+}
+
+:focus-visible {
+  outline: 3px solid #2e8b3d;
+  outline-offset: 2px;
+}
+
+/* Hide number input spinners, we use our own stepper buttons */
+input[type="number"] {
+  -moz-appearance: textfield;
+  appearance: textfield;
+}
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
